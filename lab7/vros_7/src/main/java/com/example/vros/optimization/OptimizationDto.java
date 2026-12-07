@@ -26,4 +26,7 @@ public class OptimizationDto {
 
     public record JobStatus(String jobId, Long scenarioId, String status, String message) {
     }
+
+    public record ProgressEvent(String jobId, int percent, String message) {
+    }
 }

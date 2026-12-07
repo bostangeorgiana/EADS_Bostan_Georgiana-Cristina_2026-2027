@@ -2,9 +2,10 @@ package com.example.worker;
 
 import com.example.worker.OptimizationDto.OptimizationAck;
 import com.example.worker.OptimizationDto.OptimizationRequest;
-import com.example.worker.OptimizationDto.OptimizationSolution;
 import org.springframework.kafka.annotation.KafkaListener;
 import org.springframework.kafka.core.KafkaTemplate;
+import org.springframework.kafka.support.KafkaHeaders;
+import org.springframework.messaging.handler.annotation.Header;
 import org.springframework.stereotype.Component;
 import tools.jackson.databind.json.JsonMapper;
 
@@ -13,19 +14,19 @@ public class OptimizationRequestConsumer {
 
     private final KafkaTemplate<String, String> kafkaTemplate;
     private final JsonMapper jsonMapper;
-    private final VrpSolver solver;
+    private final OptimizationTask task;
 
     public OptimizationRequestConsumer(KafkaTemplate<String, String> kafkaTemplate, JsonMapper jsonMapper,
-                                       VrpSolver solver) {
+                                       OptimizationTask task) {
         this.kafkaTemplate = kafkaTemplate;
         this.jsonMapper = jsonMapper;
-        this.solver = solver;
+        this.task = task;
     }
 
     @KafkaListener(topics = "optimization-requests", groupId = "optimization-worker")
-    public void receive(String message) {
-        System.out.println("Worker incearca sa proceseze: " + message);
+    public void receive(String message, @Header(KafkaHeaders.RECEIVED_PARTITION) int partition) {
         OptimizationRequest request = jsonMapper.readValue(message, OptimizationRequest.class);
+        System.out.println("Worker a primit job " + request.jobId() + " din partitia " + partition);
 
         if (request.vehicles() == null || request.vehicles().isEmpty() || request.depotLatitude() == null) {
             throw new IllegalArgumentException("Scenariul " + request.scenarioId() + " nu are vehicule");
@@ -34,11 +35,8 @@ public class OptimizationRequestConsumer {
         OptimizationAck ack = new OptimizationAck(request.jobId(), "RECEIVED",
                 "Worker a primit scenariul " + request.scenarioId());
         kafkaTemplate.send("optimization-acks", request.jobId(), jsonMapper.writeValueAsString(ack));
-        System.out.println("Worker a trimis confirmarea pentru job " + request.jobId());
 
-        OptimizationSolution solution = solver.solve(request);
-        kafkaTemplate.send("optimization-solutions", request.jobId(), jsonMapper.writeValueAsString(solution));
-        System.out.println("Worker a trimis solutia: " + solution.routes().size() + " rute, "
-                + solution.totalDistanceKm() + " km");
+        task.run(request);
+        System.out.println("Worker e liber pentru urmatorul mesaj (job " + request.jobId() + " ruleaza in fundal)");
     }
 }

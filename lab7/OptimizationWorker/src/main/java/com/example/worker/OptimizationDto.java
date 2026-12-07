@@ -23,4 +23,7 @@ public class OptimizationDto {
     public record OptimizationSolution(String jobId, List<Route> routes, List<Long> unassignedDeliveryIds,
                                        double totalDistanceKm) {
     }
+
+    public record ProgressEvent(String jobId, int percent, String message) {
+    }
 }

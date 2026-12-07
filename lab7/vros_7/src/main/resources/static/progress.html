@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Progres optimizari</title>
+    <script src="https://cdn.jsdelivr.net/npm/@stomp/stompjs@7/bundles/stomp.umd.min.js"></script>
+</head>
+<body>
+<h1>Progres optimizari</h1>
+<ul id="log"></ul>
+<script>
+    function log(text) {
+        const li = document.createElement('li');
+        li.textContent = new Date().toLocaleTimeString() + '  ' + text;
+        document.getElementById('log').prepend(li);
+    }
+
+    const client = new StompJs.Client({ brokerURL: 'ws://' + location.host + '/ws' });
+    client.onConnect = function () {
+        log('Conectat la WebSocket');
+        client.subscribe('/topic/progress', function (m) {
+            const e = JSON.parse(m.body);
+            log('Job ' + e.jobId.substring(0, 8) + ': ' + e.percent + '% - ' + e.message);
+        });
+    };
+    client.activate();
+</script>
+</body>
+</html>

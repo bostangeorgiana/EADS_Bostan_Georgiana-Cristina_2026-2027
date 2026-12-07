@@ -5,9 +5,24 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="bf8e1183-e90c-49b7-a370-49553b9626a5" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/../lab5/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../lab5/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../lab6/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../lab6/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OptimizationWorker/src/main/java/com/example/worker/DeadLetterConsumer.java" beforeDir="false" afterPath="$PROJECT_DIR$/OptimizationWorker/src/main/java/com/example/worker/DeadLetterConsumer.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OptimizationWorker/src/main/java/com/example/worker/KafkaErrorConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/OptimizationWorker/src/main/java/com/example/worker/KafkaErrorConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OptimizationWorker/src/main/java/com/example/worker/OptimizationDto.java" beforeDir="false" afterPath="$PROJECT_DIR$/OptimizationWorker/src/main/java/com/example/worker/OptimizationDto.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OptimizationWorker/src/main/java/com/example/worker/OptimizationRequestConsumer.java" beforeDir="false" afterPath="$PROJECT_DIR$/OptimizationWorker/src/main/java/com/example/worker/OptimizationRequestConsumer.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OptimizationWorker/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/OptimizationWorker/src/main/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OptimizationWorker/target/classes/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/OptimizationWorker/target/classes/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OptimizationWorker/target/classes/com/example/worker/KafkaErrorConfig.class" beforeDir="false" afterPath="$PROJECT_DIR$/OptimizationWorker/target/classes/com/example/worker/KafkaErrorConfig.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OptimizationWorker/target/classes/com/example/worker/OptimizationDto.class" beforeDir="false" afterPath="$PROJECT_DIR$/OptimizationWorker/target/classes/com/example/worker/OptimizationDto.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OptimizationWorker/target/classes/com/example/worker/OptimizationRequestConsumer.class" beforeDir="false" afterPath="$PROJECT_DIR$/OptimizationWorker/target/classes/com/example/worker/OptimizationRequestConsumer.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OptimizationWorker/target/maven-status/maven-compiler-plugin/compile/default-compile/createdFiles.lst" beforeDir="false" afterPath="$PROJECT_DIR$/OptimizationWorker/target/maven-status/maven-compiler-plugin/compile/default-compile/createdFiles.lst" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OptimizationWorker/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" beforeDir="false" afterPath="$PROJECT_DIR$/OptimizationWorker/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/vros_7/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/vros_7/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/vros_7/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/vros_7/src/main/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/vros_7/src/main/java/com/example/vros/optimization/KafkaConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/vros_7/src/main/java/com/example/vros/optimization/KafkaConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/vros_7/src/main/java/com/example/vros/optimization/OptimizationDto.java" beforeDir="false" afterPath="$PROJECT_DIR$/vros_7/src/main/java/com/example/vros/optimization/OptimizationDto.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/vros_7/src/main/java/com/example/vros/security/SecurityConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/vros_7/src/main/java/com/example/vros/security/SecurityConfig.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -26,31 +41,31 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "main",
-    "ignore.virus.scanning.warn.message": "true",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "C:/Users/40749/Documents/GitHub/EADS_Bostan_Georgiana-Cristina_2026-2027/lab7",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.jshint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.jshint": "",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/40749/Documents/GitHub/EADS_Bostan_Georgiana-Cristina_2026-2027/lab7&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;
   },
-  "keyToStringList": {
-    "com.intellij.ide.scratch.ScratchImplUtil$2/New Scratch File": [
-      "TEXT"
+  &quot;keyToStringList&quot;: {
+    &quot;com.intellij.ide.scratch.ScratchImplUtil$2/New Scratch File&quot;: [
+      &quot;TEXT&quot;
     ]
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="C:\Users\40749\Documents\GitHub\EADS_Bostan_Georgiana-Cristina_2026-2027\lab5\vros_5\src\main\java\com\example\vros" />

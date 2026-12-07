@@ -32,7 +32,7 @@ public class SecurityConfig {
                 .logout(logout -> logout.disable())
                 .sessionManagement(session -> session.sessionCreationPolicy(SessionCreationPolicy.STATELESS))
                 .authorizeHttpRequests(auth -> auth
-                        .requestMatchers("/login", "/register", "/refresh", "/logout", "/error").permitAll()
+                        .requestMatchers("/login", "/register", "/refresh", "/logout", "/error", "/ws/**", "/progress.html").permitAll()
                         .requestMatchers("/swagger-ui.html", "/swagger-ui/**", "/v3/api-docs/**").permitAll()
                         .requestMatchers(HttpMethod.GET, "/api/**").permitAll()
                         .requestMatchers("/api/v1/deliveries/**").hasAnyRole("ADMIN", "CUSTOMER")

@@ -14,7 +14,7 @@ public class KafkaErrorConfig {
 
     @Bean
     public NewTopic deadLetterTopic() {
-        return TopicBuilder.name("optimization-requests-dlt").partitions(1).replicas(1).build();
+        return TopicBuilder.name("optimization-requests-dlt").partitions(3).replicas(1).build();
     }
 
     @Bean
