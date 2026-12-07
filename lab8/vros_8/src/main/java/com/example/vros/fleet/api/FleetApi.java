@@ -1,7 +1,5 @@
-package com.example.vros.fleet;
+package com.example.vros.fleet.api;
 
-import com.example.vros.fleet.internal.Driver;
-import com.example.vros.fleet.internal.DriverRepository;
 import com.example.vros.fleet.internal.Vehicle;
 import com.example.vros.fleet.internal.VehicleRepository;
 import org.springframework.stereotype.Service;
@@ -16,11 +14,9 @@ public class FleetApi {
     }
 
     private final VehicleRepository vehicleRepository;
-    private final DriverRepository driverRepository;
 
-    public FleetApi(VehicleRepository vehicleRepository, DriverRepository driverRepository) {
+    public FleetApi(VehicleRepository vehicleRepository) {
         this.vehicleRepository = vehicleRepository;
-        this.driverRepository = driverRepository;
     }
 
     @Transactional(readOnly = true)
@@ -37,12 +33,5 @@ public class FleetApi {
             depotLongitude = vehicle.getDepot().getLongitude();
         }
         return Optional.of(new VehicleInfo(vehicle.getId(), vehicle.getCapacity(), depotLatitude, depotLongitude));
-    }
-
-    @Transactional
-    public Long createDriver(String name, String email, String phone, Long userId) {
-        Driver driver = new Driver(name, email, phone);
-        driver.setUserId(userId);
-        return driverRepository.save(driver).getId();
     }
 }

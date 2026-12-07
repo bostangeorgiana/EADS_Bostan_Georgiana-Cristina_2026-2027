@@ -1,7 +1,7 @@
 package com.example.vros.security.internal;
 
 import com.example.vros.delivery.DeliveryApi;
-import com.example.vros.fleet.FleetApi;
+import com.example.vros.fleet.DriverApi;
 import com.example.vros.security.internal.AuthDto.LoginResponse;
 import com.example.vros.security.internal.AuthDto.RegisterRequest;
 import com.example.vros.security.internal.AuthDto.RegisterResponse;
@@ -23,7 +23,7 @@ public class AuthService {
 
     private final UserRepository userRepository;
     private final DeliveryApi deliveryApi;
-    private final FleetApi fleetApi;
+    private final DriverApi driverApi;
     private final PasswordEncoder passwordEncoder;
     private final JwtService jwtService;
     private final RefreshTokenRepository refreshTokenRepository;
@@ -31,13 +31,13 @@ public class AuthService {
     private final long refreshExpirationMs;
 
     public AuthService(UserRepository userRepository, DeliveryApi deliveryApi,
-                       FleetApi fleetApi, PasswordEncoder passwordEncoder,
+                       DriverApi driverApi, PasswordEncoder passwordEncoder,
                        JwtService jwtService, RefreshTokenRepository refreshTokenRepository,
                        UserDetailsService userDetailsService,
                        @Value("${jwt.refresh-expiration-ms}") long refreshExpirationMs) {
         this.userRepository = userRepository;
         this.deliveryApi = deliveryApi;
-        this.fleetApi = fleetApi;
+        this.driverApi = driverApi;
         this.passwordEncoder = passwordEncoder;
         this.jwtService = jwtService;
         this.refreshTokenRepository = refreshTokenRepository;
@@ -99,7 +99,7 @@ public class AuthService {
             profileId = deliveryApi.createCustomer(request.name(), request.email(), request.phone(),
                     request.address(), request.latitude(), request.longitude(), user.getId());
         } else {
-            profileId = fleetApi.createDriver(request.name(), request.email(), request.phone(), user.getId());
+            profileId = driverApi.createDriver(request.name(), request.email(), request.phone(), user.getId());
         }
 
         return new RegisterResponse(user.getId(), user.getUsername(), user.getRole().name(), profileId);

@@ -2,7 +2,7 @@ package com.example.vros.scenario.internal;
 
 import com.example.vros.common.ResourceNotFoundException;
 import com.example.vros.delivery.DeliveryApi;
-import com.example.vros.fleet.FleetApi;
+import com.example.vros.fleet.api.FleetApi;
 import com.example.vros.scenario.internal.ScenarioDto.ScenarioRequest;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
