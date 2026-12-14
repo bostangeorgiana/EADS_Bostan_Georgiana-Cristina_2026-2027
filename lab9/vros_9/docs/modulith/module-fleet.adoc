@@ -1,0 +1,12 @@
+[%autowidth.stretch, cols="h,a"]
+|===
+|Base package
+|`com.example.vros.fleet`
+|Spring components
+|_Services_
+
+* `c.e.v.f.DriverApi`
+* `c.e.v.f.api.FleetApi`
+|Events listened to
+|* `c.e.v.d.DeliveryCreated` (async) 
+|===

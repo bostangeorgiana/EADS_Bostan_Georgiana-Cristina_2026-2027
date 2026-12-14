@@ -1,7 +1,7 @@
 package com.example.vros.user;
 
 import jakarta.persistence.*;
-
+//customer\Customer.java + ...\driver\Driver.java
 @Entity
 @Table(name = "users")
 public class AppUser {

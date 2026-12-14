@@ -1,0 +1,12 @@
+[%autowidth.stretch, cols="h,a"]
+|===
+|Base package
+|`com.example.vros.scenario`
+|Spring components
+|_Services_
+
+* `c.e.v.s.ScenarioApi`
+|Bean references
+|* `c.e.v.f.api.FleetApi` (in Fleet)
+* `c.e.v.d.DeliveryApi` (in Delivery)
+|===

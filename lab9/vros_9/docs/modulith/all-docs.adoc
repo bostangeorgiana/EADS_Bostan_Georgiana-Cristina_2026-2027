@@ -1,0 +1,27 @@
+== VrosApplication
+plantuml::components.puml[,,format=svg]
+
+== Common
+plantuml::module-common.puml[,,format=svg]
+include::module-common.adoc[]
+
+== Delivery
+plantuml::module-delivery.puml[,,format=svg]
+include::module-delivery.adoc[]
+
+== Fleet
+plantuml::module-fleet.puml[,,format=svg]
+include::module-fleet.adoc[]
+
+== Scenario
+plantuml::module-scenario.puml[,,format=svg]
+include::module-scenario.adoc[]
+
+== Security
+plantuml::module-security.puml[,,format=svg]
+include::module-security.adoc[]
+
+== Optimization
+plantuml::module-optimization.puml[,,format=svg]
+include::module-optimization.adoc[]
+

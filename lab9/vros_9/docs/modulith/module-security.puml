@@ -1,0 +1,33 @@
+@startuml
+title <size:24>Security</size>
+
+set separator none
+top to bottom direction
+
+<style>
+  root {
+    BackgroundColor: #ffffff
+    FontColor: #444444
+  }
+</style>
+
+!include <C4/C4>
+!include <C4/C4_Context>
+!include <C4/C4_Component>
+
+System_Boundary("VrosApplication_boundary", "VrosApplication", $tags="") {
+  Container_Boundary("VrosApplication.VrosApplication_boundary", "VrosApplication", $tags="") {
+    Component(VrosApplication.VrosApplication.Delivery, "Delivery", $techn="Module", $descr="", $tags="", $link="")
+    Component(VrosApplication.VrosApplication.Fleet, "Fleet", $techn="Module", $descr="", $tags="", $link="")
+    Component(VrosApplication.VrosApplication.Security, "Security", $techn="Module", $descr="", $tags="", $link="")
+  }
+
+}
+
+Rel(VrosApplication.VrosApplication.Security, VrosApplication.VrosApplication.Delivery, "uses", $techn="", $tags="", $link="")
+Rel(VrosApplication.VrosApplication.Security, VrosApplication.VrosApplication.Fleet, "uses", $techn="", $tags="", $link="")
+Rel(VrosApplication.VrosApplication.Fleet, VrosApplication.VrosApplication.Delivery, "listens to", $techn="", $tags="", $link="")
+
+SHOW_LEGEND(true)
+hide stereotypes
+@enduml

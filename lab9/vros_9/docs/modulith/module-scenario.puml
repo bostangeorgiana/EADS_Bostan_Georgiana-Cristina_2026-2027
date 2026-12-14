@@ -1,0 +1,37 @@
+@startuml
+title <size:24>Scenario</size>
+
+set separator none
+top to bottom direction
+
+<style>
+  root {
+    BackgroundColor: #ffffff
+    FontColor: #444444
+  }
+</style>
+
+!include <C4/C4>
+!include <C4/C4_Context>
+!include <C4/C4_Component>
+
+System_Boundary("VrosApplication_boundary", "VrosApplication", $tags="") {
+  Container_Boundary("VrosApplication.VrosApplication_boundary", "VrosApplication", $tags="") {
+    Component(VrosApplication.VrosApplication.Common, "Common", $techn="Module", $descr="", $tags="", $link="")
+    Component(VrosApplication.VrosApplication.Delivery, "Delivery", $techn="Module", $descr="", $tags="", $link="")
+    Component(VrosApplication.VrosApplication.Fleet, "Fleet", $techn="Module", $descr="", $tags="", $link="")
+    Component(VrosApplication.VrosApplication.Scenario, "Scenario", $techn="Module", $descr="", $tags="", $link="")
+  }
+
+}
+
+Rel(VrosApplication.VrosApplication.Fleet, VrosApplication.VrosApplication.Delivery, "listens to", $techn="", $tags="", $link="")
+Rel(VrosApplication.VrosApplication.Fleet, VrosApplication.VrosApplication.Common, "depends on", $techn="", $tags="", $link="")
+Rel(VrosApplication.VrosApplication.Delivery, VrosApplication.VrosApplication.Common, "depends on", $techn="", $tags="", $link="")
+Rel(VrosApplication.VrosApplication.Scenario, VrosApplication.VrosApplication.Common, "depends on", $techn="", $tags="", $link="")
+Rel(VrosApplication.VrosApplication.Scenario, VrosApplication.VrosApplication.Fleet, "uses", $techn="", $tags="", $link="")
+Rel(VrosApplication.VrosApplication.Scenario, VrosApplication.VrosApplication.Delivery, "uses", $techn="", $tags="", $link="")
+
+SHOW_LEGEND(true)
+hide stereotypes
+@enduml

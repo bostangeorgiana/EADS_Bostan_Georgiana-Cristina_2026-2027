@@ -1,0 +1,64 @@
+﻿=== FOLDERE (2 niveluri) ===
+lab1
+    .idea
+    .mvn
+    src
+    target
+lab1-client
+    .idea
+    src
+lab2
+    .mvn
+    data
+    src
+    target
+lab3
+    .mvn
+    src
+lab4
+    .idea
+    vros
+lab5
+    .idea
+    vros_5
+lab6
+    .github
+    .idea
+    vros_6
+lab7
+    .github
+    .idea
+    backup_homework
+    OptimizationWorker
+    vros_7
+lab8
+    .github
+    .idea
+    backup_homework
+    DistanceService
+    OptimizationWorker
+    vros_8
+    vros_8_compulsory
+    vros_8_homework
+lab9
+    .github
+    .idea
+    backup_homework
+    OptimizationWorker
+    vros_9
+    vros_9_compulsory
+    vros_9_homework
+tomcat
+    bin
+    conf
+    lib
+    logs
+    temp
+    webapps
+    work
+=== UNDE E DistanceService si fisierele noi din Worker ===
+C:\Users\40749\Documents\GitHub\EADS_Bostan_Georgiana-Cristina_2026-2027\lab8\DistanceService\src\main\java\com\example\distance\DistanceController.java
+C:\Users\40749\Documents\GitHub\EADS_Bostan_Georgiana-Cristina_2026-2027\lab8\OptimizationWorker\src\main\java\com\example\worker\DistanceClient.java
+C:\Users\40749\Documents\GitHub\EADS_Bostan_Georgiana-Cristina_2026-2027\lab8\OptimizationWorker\src\main\java\com\example\worker\DistanceDemo.java
+=== distance.url in application.properties ===
+C:\Users\40749\Documents\GitHub\EADS_Bostan_Georgiana-Cristina_2026-2027\lab8\OptimizationWorker\src\main\resources\application.properties

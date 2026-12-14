@@ -1,0 +1,9 @@
+[%autowidth.stretch, cols="h,a"]
+|===
+|Base package
+|`com.example.vros.delivery`
+|Spring components
+|_Services_
+
+* `c.e.v.d.DeliveryApi`
+|===

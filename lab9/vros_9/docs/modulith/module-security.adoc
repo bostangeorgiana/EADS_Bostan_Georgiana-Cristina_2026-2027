@@ -1,0 +1,8 @@
+[%autowidth.stretch, cols="h,a"]
+|===
+|Base package
+|`com.example.vros.security`
+|Bean references
+|* `c.e.v.d.DeliveryApi` (in Delivery)
+* `c.e.v.f.DriverApi` (in Fleet)
+|===

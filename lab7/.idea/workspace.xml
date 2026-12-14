@@ -5,7 +5,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="bf8e1183-e90c-49b7-a370-49553b9626a5" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/../lab6/vros_6/src/main/java/com/example/vros/user/AppUser.java" beforeDir="false" afterPath="$PROJECT_DIR$/../lab6/vros_6/src/main/java/com/example/vros/user/AppUser.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../lab8/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../lab8/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -82,6 +84,11 @@
           <url>file://$PROJECT_DIR$/vros/src/main/java/com/example/vros/service/DeliveryService.java</url>
           <line>37</line>
           <option name="timeStamp" value="5" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/OptimizationWorker/src/main/java/com/example/worker/OptimizationRequestConsumer.java</url>
+          <line>25</line>
+          <option name="timeStamp" value="6" />
         </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>
