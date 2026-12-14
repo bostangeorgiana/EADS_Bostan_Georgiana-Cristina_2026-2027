@@ -1,0 +1,33 @@
+﻿=== FISIERE ===
+2026-12-15T00-13-33_959-jvmRun1.dump
+2026-12-15T00-13-33_959-jvmRun1.dumpstream
+com.example.vros.delivery.DeliveryModuleTests.txt
+com.example.vros.DocumentationTests.txt
+com.example.vros.ModularityTests.txt
+com.example.vros.NamedInterfaceBoundaryTests.txt
+TEST-com.example.vros.delivery.DeliveryModuleTests.xml
+TEST-com.example.vros.DocumentationTests.xml
+TEST-com.example.vros.ModularityTests.xml
+TEST-com.example.vros.NamedInterfaceBoundaryTests.xml
+=== DUMP ===
+# Created at 2026-12-15T00:13:35.489
+java.lang.RuntimeException: Unable to create test class 'com.example.vros.requests.DeliveryRequestClientTests'
+	at org.apache.maven.surefire.api.util.DefaultScanResult.loadClass(DefaultScanResult.java:117)
+	at org.apache.maven.surefire.api.util.DefaultScanResult.applyFilter(DefaultScanResult.java:85)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.scanClasspath(JUnitPlatformProvider.java:156)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invoke(JUnitPlatformProvider.java:136)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: java.lang.ClassNotFoundException: com.example.vros.requests.DeliveryRequestClientTests
+	at java.base/jdk.internal.loader.BuiltinClassLoader.loadClass(BuiltinClassLoader.java:580)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:490)
+	at org.apache.maven.surefire.api.util.DefaultScanResult.loadClass(DefaultScanResult.java:115)
+	... 7 more
+
+
+# Created at 2026-12-15T00:13:35.510
+Unable to create test class 'com.example.vros.requests.DeliveryRequestClientTests'
+
+=== RAPORT ===
